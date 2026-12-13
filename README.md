@@ -8,6 +8,45 @@ Amounts are in Indian Rupees (₹) by default and are stored as integer paise, s
 
 ---
 
+## 📸 Application Preview
+
+Ledgerly comes with a modern, responsive interface designed to make personal finance management simple and intuitive.
+
+### Dashboard
+
+Get a complete overview of your monthly finances, including income, expenses, savings and budget progress.
+
+![Ledgerly Dashboard](screenshots/dashboard1.png)
+![Ledgerly Dashboard](screenshots/dashboard2.png)
+![Ledgerly Dashboard](screenshots/dashboard3.png)
+
+### Analytics & Smart Insights
+
+Understand your spending habits through interactive charts, category-wise breakdowns and automatically generated financial insights.
+
+![Ledgerly Analytics](screenshots/analytics1.png)
+![Ledgerly Analytics](screenshots/analytics2.png)
+
+### Expense Management
+
+Record, search, filter and manage transactions with ease.
+
+![Ledgerly Expenses](screenshots/transaction.png)
+
+### Monthly Budget Planning
+
+Plan your monthly income, allocate category-wise budgets and track your financial allocation.
+
+![Ledgerly Monthly Plan](screenshots/monthly-plan.png)
+
+### Preferences & Settings
+
+Customize your experience with themes, animations, currency preferences and category management.
+
+![Ledgerly Settings](screenshots/settings.png)
+
+---
+
 ## Features
 
 - **Daily expense tracking.** Adding an expense takes a few keystrokes: press `N`, type the amount, pick a category, press Enter. The date defaults to today, the last payment method is remembered, and there's a *Save & add another* option for logging several items in a row.
